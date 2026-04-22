@@ -1,8 +1,8 @@
-cmake_minimum_required(VERSION 3.01)
-project(A-plus-B)
+cmake_minimum_required(VERSION 3.10)
+project(A_plus_B)
 
-set(CMAKE_CXX_STANDARD 14)
-
-include_directories(${project_source_dir}/)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
 
 add_executable(code solution.cpp)
